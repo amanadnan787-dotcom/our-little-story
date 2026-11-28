@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4f2">
+<title>Our Little Story | Aman & Hooriya</title>
+<style>
+:root{--rose:#b86f80;--rose2:#e8aab4;--ink:#59454b;--muted:#8c747b;--paper:#fffaf7;--blush:#fff0f1;--line:#f0d9dc;--gold:#d8b879}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit}.topline{position:fixed;top:0;left:0;height:3px;background:var(--rose);width:0;z-index:20}
+nav{position:sticky;top:0;z-index:10;background:#fffaf2eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:13px 10px}
+nav a{text-decoration:none;font:10px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#926d77}
+.hero{min-height:94svh;display:grid;place-items:center;text-align:center;padding:70px 20px 55px;background:radial-gradient(circle at 12% 18%,#fbe0e3 0,transparent 28%),radial-gradient(circle at 88% 75%,#f7e8d5 0,transparent 27%),linear-gradient(145deg,#fff9f5,#fff0f1);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#d99aa7;opacity:.45;font-size:clamp(60px,12vw,120px)}.hero:before{left:7%;top:10%;transform:rotate(-18deg)}.hero:after{right:8%;bottom:8%;transform:rotate(20deg)}
+.kicker{font:10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(46px,10vw,92px);font-weight:400;line-height:.98;color:#9e5e70;margin:22px 0}
+.hero p{font-size:clamp(16px,2.5vw,20px);line-height:1.8;max-width:590px;margin:0 auto 28px;color:#806b71}
+.btn{display:inline-block;border:0;border-radius:50px;background:var(--rose);color:white;text-decoration:none;padding:13px 23px;font:12px Arial,sans-serif;letter-spacing:1px;cursor:pointer;box-shadow:0 8px 24px #b86f8030}
+.hero .tiny{font:10px Arial,sans-serif;letter-spacing:2px;color:#aa8991;margin-top:20px}
+section{max-width:1000px;margin:auto;padding:76px 22px}.center{text-align:center}.chapter{font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--rose)}
+h2{font-size:clamp(32px,6vw,48px);font-weight:400;color:#9e5e70;text-align:center;margin:12px 0}
+.lead{max-width:680px;margin:0 auto 34px;text-align:center;line-height:1.9;color:var(--muted);font-size:16px}
+.story{max-width:720px;margin:38px auto 0;border-left:1px solid #e7b5bf;padding-left:25px}
+.moment{position:relative;background:white;border:1px solid var(--line);border-radius:17px;padding:21px 23px;margin:0 0 18px;box-shadow:0 9px 26px #7c4b5510}
+.moment:before{content:"";position:absolute;left:-32px;top:24px;width:11px;height:11px;background:var(--rose);border:4px solid var(--paper);border-radius:50%}
+.moment .date{font:9px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#b17b88}.moment h3{font-size:22px;font-weight:400;color:#a15f73;margin:8px 0}.moment p{font-size:15px;line-height:1.85;color:#806d72;margin:0}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:35px}
+.photo{margin:0;background:white;padding:9px 9px 17px;border:1px solid var(--line);border-radius:13px;box-shadow:0 10px 28px #784b5514;transform:rotate(var(--tilt,0deg));}
+.photo:nth-child(odd){--tilt:-1deg}.photo:nth-child(even){--tilt:1deg}.photo img{width:100%;height:clamp(190px,35vw,360px);object-fit:cover;border-radius:7px;display:block}.photo figcaption{text-align:center;font-style:italic;color:#98747e;font-size:14px;padding:12px 5px 0}
+@media(min-width:700px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.photo img{height:300px}}
+.rating{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;max-width:650px;margin:32px auto}
+.rate{border:1px solid var(--line);border-radius:14px;background:white;padding:16px 5px;text-align:center}.rate strong{display:block;color:#a35f73;font-size:clamp(23px,4vw,34px);font-weight:400}.rate span{display:block;color:#9c8188;font:9px Arial,sans-serif;letter-spacing:1px;margin-top:7px}
+.current{background:#fff0f2;border:1px solid #e8c5cd;border-radius:18px;padding:22px;text-align:center;max-width:540px;margin:0 auto}.current b{color:#a45f73;font-size:19px;font-weight:400}.current p{line-height:1.8;color:#826b72;margin:9px 0 0}
+.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px}
+.tile{border:1px solid var(--line);background:#fff;border-radius:17px;padding:23px;text-align:center}.tile .icon{font-size:30px}.tile h3{font-size:21px;font-weight:400;color:#a15f73;margin:10px 0}.tile p{font-size:14px;line-height:1.8;color:#826b72;margin:0}
+.touch{background:linear-gradient(140deg,#fff0f2,#fff9f4);border:1px solid var(--line);border-radius:24px;padding:35px 25px;margin-top:24px}
+.touch p{max-width:700px;margin:14px auto;text-align:center;line-height:1.95;color:#806a71;font-size:16px}
+.end{background:#fff0f2;border-radius:26px;padding:45px 25px;text-align:center}.end p{max-width:670px;margin:16px auto;line-height:1.95;color:#806a71;font-size:16px}
+footer{text-align:center;padding:35px 12px 50px;font:10px Arial,sans-serif;letter-spacing:2px;color:#ad8b93}
+.hearts{color:#c57b8b;letter-spacing:8px;font-size:22px;margin-top:22px}
+@media(max-width:520px){nav{gap:11px}nav a{font-size:9px}.gallery{grid-template-columns:1fr}.photo img{height:auto;max-height:520px}.rating{gap:5px}.rate{padding:13px 2px}}
+</style>
+</head>
+<body>
+<div class="topline" id="progress"></div>
+<nav>
+<a href="#beginning">Beginning</a><a href="#moments">Memories</a><a href="#gallery">Photos</a><a href="#feelings">The feelings</a><a href="#dreams">Dreams</a><a href="#future">Someday</a>
+</nav>
+<header class="hero">
+ <div>
+  <div class="kicker">a story made of little moments</div>
+  <h1>Aman &<br>Hooriya</h1>
+  <p>Not a perfect fairytale. Just our own little story — the conversations, the laughter, the shy moments, the silly jokes, and all the memories that made me feel lucky to know you.</p>
+  <a class="btn" href="#beginning">Turn the first page ♡</a>
+  <div class="tiny">MADE WITH CARE · ONE MEMORY AT A TIME</div>
+ </div>
+</header>
+
+<section id="beginning">
+ <div class="chapter center">chapter one · where it began</div><h2>From a simple hello</h2>
+ <p class="lead">If someone had told me that a few ordinary college moments would become this important to me, I probably wouldn't have believed them. It began with little conversations — classwork, questions, names, and those first messages that slowly made talking to you feel natural.</p>
+ <div class="story">
+  <article class="moment"><div class="date">The first chapter</div><h3>A classroom and a conversation</h3><p>It started with seeing each other around class, a little homework conversation, and getting to know each other's names. Nothing dramatic — just the beginning of something I would come to treasure.</p></article>
+  <article class="moment"><div class="date">The messages</div><h3>From classwork to our own little world</h3><p>Then came Instagram, WhatsApp, asking about work, sharing reels, checking how much the other had studied, and conversations that sometimes lasted longer than expected. The little things started becoming our things.</p></article>
+  <article class="moment"><div class="date">The tiny details</div><h3>Our own language</h3><p>Stickers, inside jokes, playful teasing, random reels, and the way a simple message could make an ordinary day feel a little brighter. I started looking forward to those small moments.</p></article>
+ </div>
+</section>
+
+<section id="moments">
+ <div class="chapter center">chapter two · the memories</div><h2>Moments I keep replaying</h2>
+ <p class="lead">Some memories are special because of what happened. Others are special because of how they made me feel. These are a few that stayed with me.</p>
+ <div class="story">
+  <article class="moment"><div class="date">The competition day</div><h3>The moment I fed you</h3><p>At the competition, when I got to feed you, I felt ridiculously happy. It was such a small moment from the outside, but inside it felt huge to me. I remember feeling excited, grateful, a little shy, and just so happy that I got to share that moment with you. It became one of those memories I know I'll smile about again.</p></article>
+  <article class="moment"><div class="date">The very next day</div><h3>Then you fed me with your own hands</h3><p>And the next day, you fed me too. I don't think you realise how much that meant to me. It made the previous day's memory even sweeter — not because it had to mean anything big, but because it was a thoughtful little moment between us that I got to keep.</p></article>
+  <article class="moment"><div class="date">Dream Team Crew</div><h3>Our little team energy</h3><p>Dream Team Crew — just the sound of it brings back that feeling of being on the same side, sharing the moment, laughing, and making our own memories. I love having little phrases and memories that belong to our story.</p></article>
+  <article class="moment"><div class="date">Dream World day</div><h3>Bumping into you, again and again</h3><p>That day at Dream World was so lovely. We kept bumping into each other and playfully messing around. I remember holding your hand at little moments, and helping you up when you were in your heels. Those tiny, unplanned moments made me so happy. Even the smallest touch felt special because it was you.</p></article>
+  <article class="moment"><div class="date">The everyday magic</div><h3>Our random little touches</h3><p>Sometimes our hands would brush or we'd end up close without planning it. I would feel this quiet burst of happiness. I love how comfortable we've become around each other — the playful moments, the easy laughter, and the way we can just be ourselves.</p></article>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="chapter center">chapter three · little snapshots</div><h2>Our photo corner</h2>
+ <p class="lead">A few silly filters, favourite faces, and a day by the water. Not every picture needs to be perfect; some are lovely simply because they are ours.</p>
+ <div class="gallery">
+  <figure class="photo"><img src="assets/01-funny-filters.png" alt="A pair of funny filter selfies"><figcaption>Our very serious photo-shoot. Obviously. 🐶</figcaption></figure>
+  <figure class="photo"><img src="assets/02-silly-selfie.jpg" alt="A playful filter selfie"><figcaption>The filter era deserves its own chapter.</figcaption></figure>
+  <figure class="photo"><img src="assets/03-her-filter-selfie.jpg" alt="A playful selfie"><figcaption>A little snapshot I wanted to keep.</figcaption></figure>
+  <figure class="photo"><img src="assets/04-us-together.jpg" alt="A photo of us together"><figcaption>A favourite little us moment. ♡</figcaption></figure>
+  <figure class="photo"><img src="assets/05-dream-world-day.jpg" alt="The two of us standing in the water"><figcaption>Dream World — one for the memory book.</figcaption></figure>
+  <figure class="photo"><img src="assets/06-another-silly-memory.jpg" alt="Another playful photo"><figcaption>Proof that being silly is part of the story.</figcaption></figure>
+ </div>
+</section>
+
+<section id="feelings">
+ <div class="chapter center">chapter four · the feelings meter</div><h2>From three to six</h2>
+ <p class="lead">I still remember how playfully you started telling me about your feelings. First it was three out of ten, then four, then four-and-a-half, and eventually six. Every little update made me smile more than I could explain.</p>
+ <div class="rating">
+  <div class="rate"><strong>3/10</strong><span>THE FIRST SCORE</span></div>
+  <div class="rate"><strong>4/10</strong><span>A LITTLE MORE</span></div>
+  <div class="rate"><strong>4.5/10</strong><span>THE NEXT UPDATE</span></div>
+  <div class="rate"><strong>6/10</strong><span>THE BIG JUMP</span></div>
+  <div class="rate"><strong>6/10</strong><span>RIGHT NOW</span></div>
+ </div>
+ <div class="current"><b>And we're still at six. ♡</b><p>Honestly, the fact that you began expressing those feelings more openly made me so happy. Watching you become more comfortable sharing what you feel has meant a lot to me. I don't want to rush your heart or turn a number into a promise. I just appreciate every honest little step, and I'm happy we're building comfort and trust at our own pace.</p></div>
+</section>
+
+<section>
+ <div class="chapter center">chapter five · the little things</div><h2>Things that make me smile</h2>
+ <div class="two-col">
+  <article class="tile"><div class="icon">🫶</div><h3>Feeling comfortable</h3><p>How we can be playful, tease each other, share random thoughts, and slowly feel more at ease together.</p></article>
+  <article class="tile"><div class="icon">🤭</div><h3>Your playful side</h3><p>The jokes, the little challenges, the unexpected comments, and the way you can turn a normal moment into a funny one.</p></article>
+  <article class="tile"><div class="icon">🌻</div><h3>The thoughtful gestures</h3><p>The small things — feeding each other, remembering a moment, sending a reel, or simply making time to talk.</p></article>
+  <article class="tile"><div class="icon">✨</div><h3>The little touches</h3><p>Those random moments when our hands meet, or when I get to hold your hand. They make me feel quietly, unbelievably happy.</p></article>
+ </div>
+</section>
+
+<section id="dreams">
+ <div class="chapter center">chapter six · someday dreams</div><h2>Our rainy-day plans</h2>
+ <p class="lead">There are still so many little adventures I hope we get to experience — not as a checklist, but as lovely days we can look forward to.</p>
+ <div class="two-col">
+  <article class="tile"><div class="icon">🌧️</div><h3>Rain, finally</h3><p>Getting caught in the rain, laughing, getting completely soaked, and making a whole memory out of a rainy afternoon.</p></article>
+  <article class="tile"><div class="icon">💦</div><h3>Chhap chhap!</h3><p>Splashing around like kids, making a mess of the puddles, and laughing at absolutely nothing.</p></article>
+  <article class="tile"><div class="icon">🎡</div><h3>More little adventures</h3><p>More outings, games, random plans, and days that become stories we tell again later.</p></article>
+  <article class="tile"><div class="icon">🌙</div><h3>Ordinary days together</h3><p>Even the simple plans — talking, walking, sharing snacks, and enjoying each other's company.</p></article>
+ </div>
+</section>
+
+<section id="future">
+ <div class="chapter center">the last page · for now</div><h2>What I hope for</h2>
+ <div class="end">
+  <p>I don't know exactly what every chapter ahead will look like, and I don't want to pretend that I do. But I do know that I would love to keep choosing the little moments with you — to cheer for your dreams, celebrate your wins, listen on the difficult days, make you laugh, and keep discovering new reasons to appreciate you.</p>
+  <p>When I imagine the future, I hope it has a lot of ordinary days with you in them. Growing together, supporting each other, making memories, and finding new ways to make each other smile. And if life lets us, I would love to spend a lifetime building that kind of story with you — patiently, kindly, and one day at a time.</p>
+  <p>Thank you for every little moment so far. The story is still being written.</p>
+  <div class="hearts">♡ ✿ ♡ ✿ ♡</div>
+ </div>
+</section>
+<footer>MADE BY AMAN · FOR HOORIYA · OUR STORY, STILL IN PROGRESS</footer>
+<script>
+window.addEventListener('scroll',()=>{let h=document.documentElement;let max=h.scrollHeight-h.clientHeight;document.getElementById('progress').style.width=(max? h.scrollTop/max*100:0)+'%'});
+</script>
+</body>
+</html>
